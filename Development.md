@@ -1,1 +1,2 @@
-This page contains documentation for developers
+### Backend
+The backend of Lodestone uses the Rust programming language and the Rocket web framework.
